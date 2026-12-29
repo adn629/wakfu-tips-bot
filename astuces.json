@@ -23,5 +23,26 @@
     "categorie": "Builds & Combat",
     "theme": "Équilibrer PA, PM, PO et résistances selon le rôle",
     "niveau": "Tous niveaux"
+  },
+  {
+    "categorie": "Synergie de groupe",
+    "min_niv": 1,
+    "max_niv": 80,
+    "theme": "Coordination des placements, gestion des zones et synergies PA/PM en groupe",
+    "niveau": "Débutant / Intermédiaire"
+  },
+  {
+    "categorie": "Économie & Starter Pack",
+    "min_niv": 30,
+    "max_niv": 120,
+    "theme": "Rentabiliser les bonus du Starter Pack sur les récoltes, crafts et reventes HDV",
+    "niveau": "Évolutif"
+  },
+  {
+    "categorie": "Donjons & Stasis",
+    "min_niv": 50,
+    "max_niv": 245,
+    "theme": "Choisir le bon palier de Stasis et la modulation en groupe sans perdre de temps",
+    "niveau": "Intermédiaire / HL"
   }
 ]
