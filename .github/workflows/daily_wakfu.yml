@@ -2,9 +2,8 @@ name: Astuce Wakfu Quotidienne
 
 on:
   schedule:
-    # 17:00 UTC = 18:00 heure de Paris (hiver)
     - cron: '0 17 * * *'
-  workflow_dispatch: # Permet de lancer un test manuel en 1 clic
+  workflow_dispatch:
 
 jobs:
   send:
@@ -18,7 +17,8 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Envoyer l'astuce sur Discord
+      - name: Envoyer l'astuce détaillée sur Discord
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node send_tip.js
