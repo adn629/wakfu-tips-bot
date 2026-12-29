@@ -1,0 +1,8 @@
+{
+  "niveau_moyen": 45,
+  "abonnement": "Starter Pack",
+  "mode": "groupe",
+  "taille_groupe": 7,
+  "roles": ["DPS", "Tank", "Soutien"],
+  "objectif": "montée en niveau rapide, donjons modulables et métiers"
+}
