@@ -22,7 +22,7 @@ async function genererFicheWakfu() {
     `Règles : français clair, concret, pas d'invention de chiffres de patch incertains, 2 à 4 étapes courtes.`
   ].join('\n');
 
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(geminiKey)}`;
+ const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${encodeURIComponent(geminiKey)}`;
 
   const res = await fetch(url, {
     method: 'POST',
