@@ -89,4 +89,38 @@ async function run() {
     : String(fiche.etapes || '');
 
   const payload = {
-    
+    username: 'Guide Wakfu',
+    embeds: [
+      {
+        title: `Wakfu — ${fiche.titre || item.categorie}`,
+        description: fiche.resume || '',
+        color: 0x3498db,
+        fields: [
+          {
+            name: 'Contexte groupe',
+            value: `Niv. ${niveau} • ${groupe.abonnement} • ${pool === themes ? 'Repli (tous thèmes)' : 'Filtré'}`,
+            inline: false
+          },
+          { name: 'Étapes clés', value: etapesTexte || '—', inline: false },
+          { name: 'Piège à éviter', value: fiche.piege || '—', inline: false },
+          { name: 'À vérifier en jeu', value: fiche.verification || '—', inline: false }
+        ],
+        timestamp: new Date().toISOString()
+      }
+    ]
+  };
+
+  const res = await fetch(webhookUrl, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+
+  if (!res.ok) {
+    throw new Error(`Erreur Discord ${res.status}: ${await res.text()}`);
+  }
+
+  console.log('Fiche détaillée Wakfu envoyée !');
+}
+
+run();
