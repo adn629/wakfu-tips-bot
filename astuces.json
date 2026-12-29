@@ -1,18 +1,27 @@
 [
   {
-    "categorie": "Écologie",
-    "astuce": "Replante systématiquement après tes récoltes pour maintenir les bonus de territoire et débloquer les défis environnementaux."
+    "categorie": "Écologie & Territoire",
+    "theme": "Gestion de la régénération des ressources et bonus de territoire",
+    "niveau": "Tous niveaux"
   },
   {
-    "categorie": "Économie",
-    "astuce": "Avant de mettre un objet en HDV, vérifie le prix des ressources qui servent à le craft : parfois les matières premières se vendent mieux brutes."
+    "categorie": "Économie & HDV",
+    "theme": "Comparer le prix du craft complet vs la revente des ressources brutes",
+    "niveau": "Intermédiaire"
   },
   {
-    "categorie": "Combats & Donjons",
-    "astuce": "Utilise le mode modulable et les récompenses de stèle en équipe pour maximiser tes drops sur les donjons de ta tranche."
+    "categorie": "Donjons & Stasis",
+    "theme": "Optimiser les stèles, la modulation et le placement en équipe",
+    "niveau": "Intermédiaire / HL"
   },
   {
     "categorie": "Métiers",
-    "astuce": "Profite des bonus de guilde ou des événements double XP métier pour monter tes récoltes et artisanats les plus longs."
+    "theme": "Planifier les sessions de récolte et de craft avec bonus de guilde",
+    "niveau": "Tous niveaux"
+  },
+  {
+    "categorie": "Builds & Combat",
+    "theme": "Équilibrer PA, PM, PO et résistances selon le rôle",
+    "niveau": "Tous niveaux"
   }
 ]
